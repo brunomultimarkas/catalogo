@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T19:13:53.918Z",
+ "atualizado": "2026-12-06T15:59:09.553Z",
  "posts": [
   {
    "id": "17956867272339929",
@@ -32,14 +32,6 @@
    "legenda": "SABADÃO LOJA MOVIMENTADA 🚀🤩",
    "link": "https://www.instagram.com/reel/DgknUE9zZLQ/",
    "data": "2026-12-05T15:36:08+0000"
-  },
-  {
-   "id": "17918868432498165",
-   "tipo": "VIDEO",
-   "foto": "fotos/17918868432498165.jpg",
-   "legenda": "",
-   "link": "https://www.instagram.com/reel/DgkiGfJz-Xl/",
-   "data": "2026-12-05T14:50:41+0000"
   },
   {
    "id": "17919068184493187",
@@ -4000,6 +3992,14 @@
    "legenda": "",
    "link": "https://www.instagram.com/reel/DKzOKszMdma/",
    "data": "2025-06-12T12:14:36+0000"
+  },
+  {
+   "id": "17961155588929694",
+   "tipo": "VIDEO",
+   "foto": "fotos/17961155588929694.jpg",
+   "legenda": "",
+   "link": "https://www.instagram.com/reel/DKxqR-gsoMY/",
+   "data": "2025-06-11T21:41:22+0000"
   }
  ]
 }
